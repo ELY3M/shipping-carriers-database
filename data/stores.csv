@@ -13,15 +13,15 @@ Shutterfly,https://www.shutterfly.com,USPS,you can't choose
 printify,https://printify.com,USPS - not sure about express,
 Target,https://www.target.com,USPS,you can't choose
 Mayo Clinic Store,https://store.mayoclinic.com,FedEx and USPS,you can't choose
-Vitalitymedical,https://www.vitalitymedical.com,USPS and FedEx,you can't choose
+Vitalitymedical,https://www.vitalitymedical.com,"UPS, USPS, and FedEx",you can't choose
 Star Magic Space Age Gifts,https://starmagic.com,USPS,you can't choose
 iherb,https://iherb.com,USPS,you can't choose
 Walgreens,https://www.walgreens.com,USPS and FedEx,you can't choose
 Walmart,https://walmart.com,walmart drivers and FedEx - 3rd party sellers mostly use USPS,you can't choose
 Best Buy,https://bestbuy.com,FedEx and UPS,
-Gamestop,https://gamestop.com,FedEx and USPS,
+Gamestop,https://gamestop.com,FedEx and USPS,you can't choose
 Lowes,https://lowes.com,FedEx,
-The Home Depot,https://thehomedepot.com,UPS and FedEx - Be aware of third party sellers,
+The Home Depot,https://thehomedepot.com,UPS and FedEx - Be aware of third party sellers,you can't choose
 MyCableMart.com,https://www.mycablemart.com,UPS,
 BatteriesPlus,https://www.batteriesplus.com,UPS,
 Higher Level Tattoo Supply,https://hltattoosupply.com,UPS,
@@ -86,5 +86,5 @@ ComplianceSigns.com,https://www.compliancesigns.com,UPS,
 Lion's Den (Adult),https://shop.lionsden.com,UPS and FedEx,
 Qunol,https://qunol.com,USPS,They only use USPS
 xeteor,https://xeteor.com/,UPS and USPS,you can choose - untested
-healthwarehouse,https://www.healthwarehouse.com,,SLOW SHIPPER!!!!!!
+healthwarehouse,https://www.healthwarehouse.com,FedEx,SLOW SHIPPER!!!!!!
 Ezdetect,https://ezdetect.com,Fulfillment by Amazon,same as Amazon - USPS and Amazon Logistics - SLOW at shipping?  have not gotten tracking number.  
